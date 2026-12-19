@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0">
+	<siteMapNode url="~/Home.aspx" title="SOC Hub" description="PhishGuard Dashboard">
+		<siteMapNode url="~/Incidents.aspx" title="Incident Queue" description="ADO.NET CRUD &amp; Cache" />
+		<siteMapNode url="~/Report.aspx" title="Report Phishing" description="Validation &amp; Upload" />
+		<siteMapNode url="~/Rules.aspx" title="Rules &amp; Badge Studio" description="DetailsView, State &amp; Fonts" />
+		<siteMapNode url="~/Login.aspx" title="Analyst Login" description="Cookies, Session &amp; QueryString" />
+	</siteMapNode>
+</siteMap>

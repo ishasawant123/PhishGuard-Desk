@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+	<Ad>
+		<ImageUrl>~/Images/ad_gear.jpg</ImageUrl>
+		<NavigateUrl>https://www.youtube.com/hashtag/mousekeyboard</NavigateUrl>
+		<AlternateText>SOC Workstation Gear</AlternateText>
+		<Impressions>60</Impressions>
+	</Ad>
+	<Ad>
+		<ImageUrl>~/Images/ad_vr.jpg</ImageUrl>
+		<NavigateUrl>https://www.youtube.com/hashtag/laptop</NavigateUrl>
+		<AlternateText>Security Lab Laptops</AlternateText>
+		<Impressions>40</Impressions>
+	</Ad>
+</Advertisements>

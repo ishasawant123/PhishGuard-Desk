@@ -1,0 +1,233 @@
+﻿:root {
+    --bg: #070b14;
+    --panel: #101827;
+    --card: #162033;
+    --cyan: #06b6d4;
+    --indigo: #6366f1;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --border: #24324d;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.topbar {
+    background: linear-gradient(90deg, #090d16, #172554, #312e81);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand h1 {
+    font-size: 1.45rem;
+    color: #22d3ee;
+    letter-spacing: 0.8px;
+}
+
+.brand span {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+}
+
+.clock-box {
+    background: rgba(6, 182, 212, 0.14);
+    border: 1px solid #22d3ee;
+    color: #22d3ee;
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.navstrip {
+    background: var(--panel);
+    padding: 0 2rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.pg-menu a {
+    display: inline-block;
+    padding: 0.85rem 1.15rem;
+    margin-right: 40px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    .pg-menu a:hover {
+        color: #22d3ee;
+        background: rgba(255,255,255,0.04);
+    }
+
+.wrap {
+    max-width: 1280px;
+    margin: 1.5rem auto;
+    padding: 0 1.5rem;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 1.5rem;
+}
+
+.sidebar {
+    background: var(--card);
+    padding: 1.2rem;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    height: fit-content;
+}
+
+    .sidebar h3 {
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        color: #22d3ee;
+        margin-bottom: 0.75rem;
+    }
+
+    .sidebar a {
+        color: var(--text);
+        text-decoration: none;
+    }
+
+.breadcrumb {
+    background: var(--panel);
+    padding: 0.65rem 1rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    margin-bottom: 1.2rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+    .breadcrumb a {
+        color: #22d3ee;
+        text-decoration: none;
+    }
+
+.card {
+    background: var(--card);
+    padding: 1.6rem;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    margin-bottom: 1.5rem;
+}
+
+    .card h2 {
+        font-size: 1.25rem;
+        margin-bottom: 1rem;
+        border-left: 4px solid #22d3ee;
+        padding-left: 0.75rem;
+    }
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+}
+
+.ctrl {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #0b1220;
+    color: #fff;
+}
+
+.btn {
+    padding: 0.6rem 1.15rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-right: 0.4rem;
+}
+
+.btn-cyan {
+    background: #22d3ee;
+    color: #061018;
+}
+
+.btn-indigo {
+    background: #6366f1;
+    color: #fff;
+}
+
+.btn-green {
+    background: #10b981;
+    color: #fff;
+}
+
+.btn-red {
+    background: #ef4444;
+    color: #fff;
+}
+
+.grid-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+    .grid-tbl th {
+        background: #0b1220;
+        color: #22d3ee;
+        padding: 0.7rem;
+        text-align: left;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .grid-tbl td {
+        padding: 0.7rem;
+        border-bottom: 1px solid #1e2d4a;
+    }
+
+.badge-red {
+    background: #dc2626;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.badge-green {
+    background: #059669;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.badge-blue {
+    background: #2563eb;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+}

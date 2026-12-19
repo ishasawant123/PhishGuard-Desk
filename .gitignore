@@ -1,0 +1,14 @@
+.vs/
+**/bin/
+**/obj/
+**/*.user
+**/*.suo
+packages/
+*.log
+*.tmp
+Uploads/*
+!Uploads/.gitkeep
+PhishGuardDesk/Uploads/
+PhishGuardDesk/Web.config
+PhishGuardDesk/Web.Debug.config
+PhishGuardDesk/Web.Release.config

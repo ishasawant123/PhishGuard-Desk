@@ -1,0 +1,73 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="PhishGuardDesk.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhishGuard Desk — URL &amp; Email Triage</title>
+    <link href="~/Styles/phishguard.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server" />
+
+        <header class="topbar">
+            <div class="brand">
+                <h1>PHISHGUARD DESK</h1>
+                <span>C:\AWTPROJECTPhish &bull; ASP.NET Web Forms &amp; ADO.NET</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:1rem;">
+                <asp:Label ID="lblAnalystBadge" runat="server" ForeColor="#4ade80" Font-Bold="true" />
+                <asp:UpdatePanel ID="upHeaderClock" runat="server">
+                    <ContentTemplate>
+                        <div class="clock-box">
+                            <asp:Label ID="lblHeaderClock" runat="server" />
+                        </div>
+                        <asp:Timer ID="HeaderClockTimer" runat="server" Interval="1000" OnTick="HeaderClockTimer_Tick" />
+                    </ContentTemplate>
+                </asp:UpdatePanel>
+            </div>
+        </header>
+
+        <nav class="navstrip">
+            <asp:Menu ID="TopMenu" runat="server" Orientation="Horizontal" CssClass="pg-menu">
+                <Items>
+                    <asp:MenuItem Text="SOC Hub" NavigateUrl="~/Home.aspx" />
+                    <asp:MenuItem Text="Incident Queue" NavigateUrl="~/Incidents.aspx" />
+                    <asp:MenuItem Text="Report Phishing" NavigateUrl="~/Report.aspx" />
+                    <asp:MenuItem Text="Rules &amp; Badge Studio" NavigateUrl="~/Rules.aspx" />
+                    <asp:MenuItem Text="Analyst Login" NavigateUrl="~/Login.aspx" />
+                </Items>
+            </asp:Menu>
+        </nav>
+
+        <div class="wrap">
+            <aside class="sidebar">
+                <h3>Triage Tree</h3>
+                <asp:TreeView ID="SideTree" runat="server" ShowLines="true">
+                    <Nodes>
+                        <asp:TreeNode Text="PhishGuard Desk" NavigateUrl="~/Home.aspx" Expanded="True">
+                            <asp:TreeNode Text="Incident CRUD &amp; Cache" NavigateUrl="~/Incidents.aspx" />
+                            <asp:TreeNode Text="Report &amp; Upload" NavigateUrl="~/Report.aspx" />
+                            <asp:TreeNode Text="Rules &amp; Badge Studio" NavigateUrl="~/Rules.aspx" />
+                            <asp:TreeNode Text="Cookies &amp; Session" NavigateUrl="~/Login.aspx" />
+                        </asp:TreeNode>
+                    </Nodes>
+                </asp:TreeView>
+            </aside>
+
+            <main>
+                <div class="breadcrumb">
+                    Breadcrumb: <asp:SiteMapPath ID="SiteMapPath1" runat="server" PathSeparator=" > " />
+                </div>
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </main>
+        </div>
+
+        <footer>
+            PhishGuard Desk &bull; AWT Practicals Integrated Application (2026)
+        </footer>
+    </form>
+</body>
+</html>
