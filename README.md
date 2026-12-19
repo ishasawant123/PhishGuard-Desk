@@ -81,7 +81,8 @@ Configure your own local MySQL connection before running the application. Do not
 
 ## Project Screenshots
 
-Screenshots of the application modules are available in the `Screenshots` folder.
+<img width="1033" height="764" alt="image" src="https://github.com/user-attachments/assets/db9b5ed6-3744-49ea-b788-7bd7b19215e7" />
+
 
 ## Learning Outcomes
 
