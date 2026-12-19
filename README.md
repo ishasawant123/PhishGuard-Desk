@@ -83,6 +83,17 @@ Configure your own local MySQL connection before running the application. Do not
 
 <img width="1033" height="764" alt="image" src="https://github.com/user-attachments/assets/db9b5ed6-3744-49ea-b788-7bd7b19215e7" />
 
+<img width="1033" height="645" alt="image" src="https://github.com/user-attachments/assets/35c4d9d4-6df0-4696-9e59-6fd9d9eda03d" />
+
+<img width="1033" height="689" alt="image" src="https://github.com/user-attachments/assets/4e45e1c3-7909-484a-ba7f-2668d6c118f9" />
+
+<img width="1033" height="745" alt="image" src="https://github.com/user-attachments/assets/b05acf8b-174b-48d5-a8a5-217d6f35652e" />
+
+![Uploading image.png…]()
+
+
+
+
 
 ## Learning Outcomes
 
